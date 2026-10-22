@@ -8,13 +8,15 @@ For a full list, see my profile [on DBLP](https://dblp.uni-trier.de/pid/04/11066
 
 ## Recent work
 
+* [Simple and Fast Signature-Free Blockchain Consensus](https://arxiv.org/abs/2609.32985)  
+With Xuechao Wang, Zhuolun Xiang, and Qianyu Yu; preprint on arXiv.
 * [Angelfish: Leader, DAG, or Anywhere in Between](https://arxiv.org/abs/2509.15847)  
 With Qianyu Yu, Nibesh Shrestha, and Xuechao Wang; to appear at CCS 2026.
-* [Simple-IT: Practical Low-Latency Signature-Free BFT Consensus](https://arxiv.org/html/2606.14404)  
-With Qianyu Yu, Juan Villacis, Zhuolun Xiang, and Xuechao Wang; preprint on arXiv.
+* [Simple-IT: Practical Low-Latency Signature-Free BFT Consensus](https://arxiv.org/abs/2606.14404)  
+With Qianyu Yu, Juan Villacis, Zhuolun Xiang, and Xuechao Wang; to appear at [IEEE Symposium on Security and Privacy (S&P 2027)](https://sp2027.ieee-security.org/).
 * [Monotone Erasure Codes](https://arxiv.org/abs/2605.22426)  
 With Vivien Bammert, Annalisa Cimatti, Orestis Alpos, and Christian Cachin; preprint on arXiv.
-* Show Me The Money: An Exercise in Proof-Driven Software Understanding  
+* [Show Me The Money: An Exercise in Proof-Driven Software Understanding](https://arxiv.org/abs/2607.16499)  
 With J. Tafese, K. Nukala, H. Saidi, N. Shankar, A. Gurfinkel, G. Losa; [CAV 2026](https://conferences.i-cav.org/2026/) in the Industrial Experience Reports & Case Studies category.
 * [Fast Deterministically Safe Proof-of-Work Consensus](https://arxiv.org/abs/2512.19968)  
 With Ali Farahbakhsh (Cornell University), Giuliano Losa (Stellar Foundation), Youer Pu (Cornell University), and Lorenzo Alvisi (Cornell University); [IEEE Symposium on Security and Privacy (S&P 2026)](https://sp2026.ieee-security.org/).
