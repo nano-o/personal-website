@@ -368,6 +368,30 @@ a:focus-visible {
   height: auto;
 }
 
+.post-figure {
+  margin: 1.45rem 0 1.9rem;
+}
+
+.post-figure img {
+  display: block;
+  width: 65%;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .post-figure img {
+    width: 100%;
+  }
+}
+
+.post-figure figcaption {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.84em;
+  font-style: italic;
+  text-align: center;
+}
+
 .content pre {
   overflow-x: auto;
   margin: 1.35rem 0 1.7rem;

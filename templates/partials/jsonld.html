@@ -217,12 +217,26 @@
       "inLanguage": {{ schema.in_language | json_encode() | safe }},
       "datePublished": {{ page.date | date(format="%+") | json_encode() | safe }},
       "dateModified": {{ page.updated | default(value=page.date) | date(format="%+") | json_encode() | safe }},
-      "author": {
+      "author": {% if page.authors %}[{% set affiliations = page.extra.affiliations | default(value=[]) %}{% for author in page.authors %}
+        {% if author == config.title %}{
+          "@type": "Person",
+          "@id": {{ person_id | json_encode() | safe }},
+          "name": {{ config.title | json_encode() | safe }},
+          "url": {{ root_url | json_encode() | safe }}
+        }{% else %}{
+          "@type": "Person",
+          "name": {{ author | json_encode() | safe }}{% if affiliations[loop.index0] %},
+          "affiliation": {
+            "@type": "Organization",
+            "name": {{ affiliations[loop.index0] | json_encode() | safe }}
+          }{% endif %}
+        }{% endif %}{% if not loop.last %},{% endif %}{% endfor %}
+      ]{% else %}{
         "@type": "Person",
         "@id": {{ person_id | json_encode() | safe }},
         "name": {{ config.title | json_encode() | safe }},
         "url": {{ root_url | json_encode() | safe }}
-      },
+      }{% endif %},
       "publisher": {
         "@type": "Person",
         "@id": {{ person_id | json_encode() | safe }},

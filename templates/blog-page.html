@@ -48,7 +48,14 @@
   <a class="back-link" href="{{ get_url(path='/blog/') }}">Back to blog</a>
   <header class="page-header post-header">
     <h1>{{ page.title }}</h1>
-    {% if page.date %}<p class="meta">By {{ config.title }} on {{ page.date | date(format="%B %d, %Y") }}</p>{% endif %}
+    {% if page.date %}<p class="meta">By
+      {%- if page.authors %}
+        {%- set affiliations = page.extra.affiliations | default(value=[]) %}
+        {%- for author in page.authors %}
+          {%- if not loop.first %}{% if loop.last %}{% if page.authors | length > 2 %},{% endif %} and{% else %},{% endif %}{% endif %} {{ author }}
+          {%- if affiliations[loop.index0] %} ({{ affiliations[loop.index0] }}){% endif %}
+        {%- endfor %}
+      {%- else %} {{ config.title }}{% endif %} on {{ page.date | date(format="%B %d, %Y") }}</p>{% endif %}
   </header>
 
   {% set hide_toc = page.extra.hide_toc | default(value=false) %}
