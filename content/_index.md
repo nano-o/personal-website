@@ -12,6 +12,8 @@ Before that, I worked at [Galois](https://galois.com/), at UCLA (as a postdoc), 
 
 # News
 
+New blog post: [Quantum-Resistant Consensus Without Post-Quantum Signatures](@/blog/quantum-resistant-consensus-without-post-quantum-signatures.md), with Zhuolun Xiang and Qianyu Yu.
+
 I am co-organizing [FRIDA 2027](https://popl27.sigplan.org/home/frida-2027), the 13th Workshop on Formal Reasoning in Distributed Algorithms, with [Brijesh Dongol](https://www.surrey.ac.uk/people/brijesh-dongol). FRIDA 2027 is a one-day workshop co-located with [POPL 2027](https://popl27.sigplan.org/) in Mexico City, Mexico, on Monday, January 11th, 2027. The [call for talks](https://popl27.sigplan.org/home/frida-2027) is open: submit a short abstract (at most 2 pages) at [frida2027.hotcrp.com](https://frida2027.hotcrp.com/) by Friday, November 6th, 2026 (AoE).
 
 New preprint on arXiv: [Simple and Fast Signature-Free Blockchain Consensus](https://arxiv.org/abs/2609.32985), with Xuechao Wang, Zhuolun Xiang, and Qianyu Yu.
