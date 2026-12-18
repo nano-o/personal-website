@@ -142,8 +142,7 @@ a:focus-visible {
   padding: 2.8rem 0 4rem;
 }
 
-.bio,
-.location {
+.bio {
   margin: 0.45rem 0;
   color: var(--muted);
 }
@@ -152,10 +151,6 @@ a:focus-visible {
   max-width: 40rem;
   font-size: 1rem;
   line-height: 1.4;
-}
-
-.location {
-  font-size: 0.94rem;
 }
 
 .profile-links {
@@ -631,8 +626,7 @@ a:focus-visible {
     font-size: 1.35rem;
   }
 
-  .bio,
-  .location {
+  .bio {
     margin: 0.28rem 0;
   }
 

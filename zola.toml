@@ -16,7 +16,6 @@ bottom_footnotes = true
 email = "giuliano@losa.fr"
 bio = "Researcher in distributed computing and formal methods"
 avatar = "/images/painting-cropped.jpg"
-location = "Washington State, USA"
 
 [extra.schema]
 alternate_names = ["nano-o"]

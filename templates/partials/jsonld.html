@@ -74,15 +74,6 @@
       "jobTitle": {{ schema.job_title | json_encode() | safe }},
       "knowsLanguage": {{ schema.knows_languages | json_encode() | safe }},
       "knowsAbout": {{ schema.knows_about | json_encode() | safe }},
-      "homeLocation": {
-        "@type": "Place",
-        "name": {{ config.extra.location | json_encode() | safe }},
-        "address": {
-          "@type": "PostalAddress",
-          "addressRegion": "WA",
-          "addressCountry": "US"
-        }
-      },
       "worksFor": [
         {% for organization in schema.works_for %}
         {
