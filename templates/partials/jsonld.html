@@ -208,7 +208,7 @@
       "inLanguage": {{ schema.in_language | json_encode() | safe }},
       "datePublished": {{ page.date | date(format="%+") | json_encode() | safe }},
       "dateModified": {{ page.updated | default(value=page.date) | date(format="%+") | json_encode() | safe }},
-      "author": {% if page.authors %}[{% set affiliations = page.extra.affiliations | default(value=[]) %}{% for author in page.authors %}
+      "author": {% if page.authors %}[{% set affiliations = page.extra.affiliations | default(value=[]) %}{% set author_urls = page.extra.author_urls | default(value=[]) %}{% for author in page.authors %}
         {% if author == config.title %}{
           "@type": "Person",
           "@id": {{ person_id | json_encode() | safe }},
@@ -216,7 +216,8 @@
           "url": {{ root_url | json_encode() | safe }}
         }{% else %}{
           "@type": "Person",
-          "name": {{ author | json_encode() | safe }}{% if affiliations[loop.index0] %},
+          "name": {{ author | json_encode() | safe }}{% if author_urls[loop.index0] %},
+          "url": {{ author_urls[loop.index0] | json_encode() | safe }}{% endif %}{% if affiliations[loop.index0] %},
           "affiliation": {
             "@type": "Organization",
             "name": {{ affiliations[loop.index0] | json_encode() | safe }}

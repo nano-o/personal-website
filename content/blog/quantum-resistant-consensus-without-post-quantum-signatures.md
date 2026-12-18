@@ -6,7 +6,8 @@ path = "blog/quantum-resistant-consensus-without-post-quantum-signatures"
 authors = ["Giuliano Losa", "Zhuolun Xiang", "Qianyu Yu"]
 
 [extra]
-affiliations = ["Stellar Development Foundation", "Aptos Labs", "HKUST"]
+affiliations = ["Stellar Development Foundation", "Aptos Labs", "HKUST (Guangzhou)"]
+author_urls = ["", "https://sites.google.com/site/danielxiangzl", "https://qyu100.github.io/"]
 katex = true
 hide_toc = true
 categories = ["bft", "consensus", "signature-free agreement", "post-quantum"]

@@ -51,8 +51,9 @@
     {% if page.date %}<p class="meta">By
       {%- if page.authors %}
         {%- set affiliations = page.extra.affiliations | default(value=[]) %}
+        {%- set author_urls = page.extra.author_urls | default(value=[]) %}
         {%- for author in page.authors %}
-          {%- if not loop.first %}{% if loop.last %}{% if page.authors | length > 2 %},{% endif %} and{% else %},{% endif %}{% endif %} {{ author }}
+          {%- if not loop.first %}{% if loop.last %}{% if page.authors | length > 2 %},{% endif %} and{% else %},{% endif %}{% endif %} {% if author_urls[loop.index0] %}<a href="{{ author_urls[loop.index0] }}">{{ author }}</a>{% else %}{{ author }}{% endif %}
           {%- if affiliations[loop.index0] %} ({{ affiliations[loop.index0] }}){% endif %}
         {%- endfor %}
       {%- else %} {{ config.title }}{% endif %} on {{ page.date | date(format="%B %d, %Y") }}</p>{% endif %}
